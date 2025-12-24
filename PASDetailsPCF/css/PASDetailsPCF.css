@@ -1,0 +1,58 @@
+/* Label Styling for all Fluent UI Components */
+.ms-Label {
+  font-size: 16px !important;
+  font-weight: normal !important;
+}
+
+/* Table Container */
+.table-container {
+  display: table;
+  width: 100%;
+  margin-top: 24px;
+  table-layout: fixed;
+}
+
+/* Table Row */
+.table-row {
+  display: table-row;
+  font-size: 17px;
+}
+
+/* Table Cell */
+.table-cell {
+  display: table-cell;
+  padding-right: 16px;
+  vertical-align: top;
+  width: 33%;
+  text-align: left;
+}
+
+/* Dropdown Style */
+.dropdown-style {
+  width: 100%;
+}
+
+/* DatePicker Style */
+.datepicker-style {
+  width: 100%;
+}
+
+/* Section Headings */
+.section-heading {
+  margin-bottom: 0;
+  text-align: left;
+}
+
+.section-subheading {
+  font-size: 1.1em;
+  color: #666;
+  margin-bottom: 8px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.general-section {
+  margin-bottom: 32px;
+}
+
+
